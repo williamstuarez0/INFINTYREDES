@@ -8,7 +8,7 @@ Formato: respuesta a pregunta (fórmula F) con modelo + B-roll (fórmula E). Doc
 |---|---|
 | Etapa | **MOFU**: el paciente ya sabe que existe la cirugía y compara la técnica o duda si confiar en ella. |
 | Audiencia | Personas a quienes les recomendaron una cirugía y no entienden en qué se diferencia la laparoscopia. Familiares que deciden con ellas. |
-| Problema concreto | Miedo a «la operación» y a un posoperatorio largo y doloroso, sin información clara. |
+| Problema concreto | Miedo a «la operación» y al posoperatorio, sin información clara. |
 | Pilar | 7. Preguntas reales (respuestas breves a dudas frecuentes). |
 | Hook demostrable | La primera pregunta aparece en pantalla en el segundo 0 y el doctor responde de inmediato. |
 | Estructura | Hook → 5 preguntas en ráfaga (≈7 s cada una) → cierre con una sola acción. |
@@ -17,13 +17,13 @@ Formato: respuesta a pregunta (fórmula F) con modelo + B-roll (fórmula E). Doc
 
 ## 2. Las 5 preguntas (texto en pantalla)
 
-Reescritas para que no prometan nada que el doctor no pueda sostener. «Duele menos» y «menos riesgo» son afirmaciones absolutas si se dicen sin matiz; la pregunta ya incluye el matiz.
+Reescritas para que no prometan nada que el doctor no pueda sostener. «Menos riesgo» es una afirmación comparativa que el doctor debe poder sostener, por eso lleva «suele». La pregunta 3 no compara el dolor: el doctor no está de acuerdo con decir que duele menos.
 
 | # | Pregunta del usuario | Pregunta en pantalla (máx. 7 palabras) |
 |---|---|---|
 | 1 | ¿Por qué eliges operar por laparoscopia? | **¿Por qué operas por laparoscopia?** |
 | 2 | ¿Qué diferencia hay con la cirugía tradicional? | **¿Qué cambia frente a la cirugía abierta?** |
-| 3 | ¿Por qué duele menos? | **¿Por qué suele doler menos?** |
+| 3 | ¿Por qué duele menos? **(el doctor no la valida)** | **¿Cómo es el dolor después?** (neutra, sin comparar) |
 | 4 | ¿Por qué hay menos riesgo? | **¿Por qué suele haber menos riesgo?** |
 | 5 | ¿Cuándo se va el paciente a casa? | **¿Cuándo regresa el paciente a casa?** |
 
@@ -44,10 +44,10 @@ Reescritas para que no prometan nada que el doctor no pueda sostener. «Duele me
 - **Guía de respuesta:** «En la abierta se hace un corte grande. En la laparoscopia son incisiones pequeñas: por una entra una cámara y por las otras, los instrumentos. [DOCTOR: confirmar cuántas incisiones usa habitualmente.]»
 - **B-roll:** diagrama neutro comparando incisión grande y varias incisiones pequeñas. `[ILUSTRACIÓN PENDIENTE: esquema anatómico genérico, sin sangre ni texto legible]`
 
-### 16–23 s — P3: ¿Por qué suele doler menos?
-- **Guía de respuesta:** «Las heridas son más pequeñas y se mueve menos tejido. Por eso, en general, el dolor posoperatorio es menor. Cada paciente responde distinto y lo acompañamos con manejo del dolor.»
+### 16–23 s — P3: ¿Cómo es el dolor después?
+- **Guía de respuesta:** «[DOCTOR: cómo describe él el dolor posoperatorio y cómo lo manejan en su práctica.] Cada paciente responde distinto.» No se compara con la cirugía abierta.
 - **B-roll:** instrumental quirúrgico limpio, macro, sin paciente `[VIDEO PENDIENTE]`.
-- **No decir:** «sin dolor», «no duele».
+- **No decir:** «duele menos», «sin dolor», «no duele».
 
 ### 23–30 s — P4: ¿Por qué suele haber menos riesgo?
 - **Guía de respuesta:** «Una herida más pequeña suele significar menos riesgo de problemas en la herida. [DOCTOR: qué complicaciones suelen reducirse según su práctica.] Ninguna cirugía es cero riesgo, y se evalúa cada caso.»
@@ -90,7 +90,7 @@ Grabar cada pregunta en una toma separada, con una pausa breve entre respuestas,
 
 **Primera línea:** 5 preguntas sobre laparoscopia, respondidas en segundos.
 
-**Desarrollo:** La laparoscopia usa incisiones pequeñas y una cámara. Por eso, en muchos casos, el dolor y el tiempo de recuperación son menores que en una cirugía abierta. No todos los pacientes son candidatos: se decide en la valoración.
+**Desarrollo:** La laparoscopia usa incisiones pequeñas y una cámara. Cada paciente evoluciona distinto y el doctor explica qué esperar en la valoración. No todos los pacientes son candidatos: se decide en la valoración.
 
 **CTA:** Escríbenos tu duda y te orientamos. `[CONTACTO PENDIENTE]`
 
@@ -114,7 +114,7 @@ Grabar cada pregunta en una toma separada, con una pausa breve entre respuestas,
 ## 9. Control de calidad
 
 - [ ] El hook se entiende en menos de un segundo.
-- [ ] Ninguna frase promete «sin dolor» ni «sin riesgo».
+- [ ] Ninguna frase dice «duele menos», «sin dolor» ni «sin riesgo».
 - [ ] No hay cifras inventadas.
 - [ ] Todo `PENDIENTE` está resuelto o reportado.
 - [ ] Subtítulos dentro de zona segura, 1080 × 1920.
